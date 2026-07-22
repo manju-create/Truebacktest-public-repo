@@ -4,8 +4,6 @@
 
 > **Note:** TrueBacktest is currently in active development as a proprietary SaaS platform. This repository serves as an architectural showcase, highlighting the system design, data pipelines, and core engineering principles behind the platform.
 
-📹 **[Watch the 3-Minute Demo / Technical Walkthrough on Loom](LINK_TO_YOUR_LOOM_VIDEO)**
-
 ---
 
 ## 🚀 The Problem
@@ -48,5 +46,5 @@ Built a robust Next.js frontend capable of handling dense data visualizations wi
 I am a Full-Stack Web Developer specializing in the MERN stack and Next.js, with a strong focus on building scalable SaaS products. I have previously interned as a web developer where I shipped live production code, and I thrive in asynchronous, fast-paced startup environments.
 
 **Let's Connect:**
-*   [LinkedIn](www.linkedin.com/in/manju-nath-87460927a)
+*   [LinkedIn](https://www.linkedin.com/in/manju-nath-87460927a/)
 *   [Email](manjunath1232005@gmail.com)
